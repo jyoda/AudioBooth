@@ -1,0 +1,12 @@
+node_modules/
+.env
+data/audiobooth.db
+data/audiobooth.db-*
+data/uploads/*
+!data/uploads/.gitkeep
+*.log
+.DS_Store
+.vscode/
+.idea/
+coverage/
+tmp/

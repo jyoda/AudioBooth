@@ -1,0 +1,24 @@
+[data-theme='dark'] {
+  --bg: #0f171b;
+  --bg-elevated: #172229;
+  --ink: #e7f0f3;
+  --ink-muted: #9db0b8;
+  --accent: #3ecfba;
+  --accent-strong: #2bb39f;
+  --accent-soft: #1a3d38;
+  --danger: #f97066;
+  --danger-soft: #3a1d1c;
+  --border: color-mix(in srgb, var(--ink) 14%, transparent);
+  --wave: #3ecfba;
+  --rec: #ff5c5c;
+  --surface-glow: radial-gradient(
+      110% 80% at 0% 0%,
+      #16352f 0%,
+      transparent 50%
+    ),
+    radial-gradient(80% 60% at 100% 10%, #1a2a36 0%, transparent 45%),
+    linear-gradient(165deg, #10181d 0%, #0f171b 50%, #121c22 100%);
+  --panel: color-mix(in srgb, var(--bg-elevated) 92%, black);
+  --panel-border: color-mix(in srgb, var(--ink) 12%, transparent);
+  --focus: #3ecfba;
+}

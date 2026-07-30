@@ -1,0 +1,26 @@
+/* Theme tokens — add a new theme by defining another [data-theme="..."] block
+   and registering it in src/modules/themes/service.js */
+
+@import url('themes/light.css');
+@import url('themes/dark.css');
+
+:root {
+  --font-display: 'Syne', 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-body: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+
+  --radius-sm: 0.4rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --shadow-soft: 0 12px 40px color-mix(in srgb, var(--ink) 12%, transparent);
+  --transition-fast: 160ms ease;
+  --transition-med: 280ms ease;
+}

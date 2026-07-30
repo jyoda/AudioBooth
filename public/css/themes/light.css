@@ -1,0 +1,24 @@
+[data-theme='light'] {
+  --bg: #e8f1f4;
+  --bg-elevated: #f7fbfc;
+  --ink: #14242b;
+  --ink-muted: #4a636d;
+  --accent: #0f7a6e;
+  --accent-strong: #0a5c53;
+  --accent-soft: #c7ebe5;
+  --danger: #b42318;
+  --danger-soft: #f9e3e1;
+  --border: color-mix(in srgb, var(--ink) 12%, transparent);
+  --wave: #1aa891;
+  --rec: #c81e1e;
+  --surface-glow: radial-gradient(
+      120% 80% at 10% -10%,
+      #b9e4de 0%,
+      transparent 55%
+    ),
+    radial-gradient(90% 70% at 100% 0%, #dce9f2 0%, transparent 50%),
+    linear-gradient(165deg, #eef5f7 0%, #e2eef2 45%, #d7e8e4 100%);
+  --panel: color-mix(in srgb, var(--bg-elevated) 88%, white);
+  --panel-border: color-mix(in srgb, var(--ink) 10%, transparent);
+  --focus: #0f7a6e;
+}
